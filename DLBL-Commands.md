@@ -29,10 +29,16 @@ Deletes all values in DATA and STACK.
 Ends the program
 
 ### (0.1.1) bedtime[DATA index]
-Interpreters need to get some sleep too. Takes a value from DATA and sleeps for roughly that amount of time (give or take 2 seconds). Also, if the interpreter is too tired it will refuse to run code. Remember to let the interpreter take frequent breaks!
+Interpreters need to get some sleep too. Takes a value from DATA and sleeps for roughly that amount of time (give or take 2 seconds).
 
 ### (0.1.1) sort
 Sorts the DATA list using an extremely efficient algorithm developed by Linus Torvalds and Albert Einstein.
 
 ### (0.1.1) temporalscannerinputoptimisedultramegav9
 User input is here! The Temporal Scanner Input Optimised Ultra Mega V9 uses an advanced AI system to predict the thoughts of the user using technology known as "CLI". It then puts this value on the STACK list.
+
+### reverse[DATA index]
+Reverse a string, puts the result in STACK.
+
+### concat[DATA index]&[DATA index]
+Concatenates two strings, puts the result in STACK.
