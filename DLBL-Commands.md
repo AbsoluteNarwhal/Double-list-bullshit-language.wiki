@@ -25,6 +25,9 @@ Multiplies two values in DATA and puts the result in STACK. Use decimal numbers 
 ### Mk. VI Nuclear Warhead
 Deletes all values in DATA and STACK.
 
+### (0.1.1) end
+Ends the program
+
 ### (0.1.1) bedtime[DATA index]
 Interpreters need to get some sleep too. Takes a value from DATA and sleeps for roughly that amount of time (give or take 2 seconds). Also, if the interpreter is too tired it will refuse to run code. Remember to let the interpreter take frequent breaks!
 
