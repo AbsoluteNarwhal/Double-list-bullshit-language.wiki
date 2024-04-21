@@ -25,5 +25,11 @@ Multiplies two values in DATA and puts the result in STACK. Use decimal numbers 
 ### Mk. VI Nuclear Warhead
 Deletes all values in DATA and STACK.
 
-### bedtime[DATA index]
+### (0.1.1) bedtime[DATA index]
 Takes a value from DATA and sleeps for roughly that amount of time (give or take 2 seconds).
+
+### (0.1.1) sort
+Sorts the DATA list using an extremely efficient algorithm developed by Linus Torvalds and Albert Einstein.
+
+### (0.1.1) temporalscannerinputoptimisedultramegav9
+User input is here! The Temporal Scanner Input Optimised Ultra Mega V9 uses an advanced AI system to predict the thoughts of the user using technology known as "CLI". It then puts this value on the STACK list.
